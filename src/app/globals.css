@@ -41,6 +41,60 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+  
+
+  
+  /* Zapier Design System Colors */
+  --color-zapier-orange: #FF4F00;
+  --color-zapier-orange-light: #FFF3E6;
+  --color-zapier-orange-dark: #CC3F00;
+  --color-zapier-blue: #6366F1;
+  --color-warm-white: #FBFBF8;
+  --color-light-gray: #F8F9FA;
+  --color-medium-gray: #6B7280;
+  --color-dark-gray: #374151;
+  --color-charcoal: #2D2E2E;
+  --color-deep-charcoal: #201515;
+  --color-success-green: #10B981;
+  --color-warning-yellow: #F59E0B;
+  --color-error-red: #EF4444;
+  
+  /* Zapier Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  
+  /* Zapier Border Radius */
+  --radius-zap-sm: 4px;
+  --radius-zap-md: 8px;
+  --radius-zap-lg: 12px;
+  --radius-zap-xl: 16px;
+  
+  /* Zapier Shadows */
+  --shadow-zap-subtle: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-zap-medium: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-zap-large: 0 10px 25px rgba(0, 0, 0, 0.15);
+  
+  /* Zapier Typography */
+  --font-zapier: Inter, system-ui, -apple-system, sans-serif;
+  --text-display-large: 48px;
+  --text-display-medium: 36px;
+  --text-heading-large: 24px;
+  --text-heading-medium: 20px;
+  --text-heading-small: 16px;
+  --text-body-large: 18px;
+  --text-body-medium: 16px;
+  --text-body-small: 14px;
+  --text-caption: 12px;
+  
+  /* Zapier Transitions */
+  --transition-zap-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-zap-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-zap-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 :root {
@@ -118,5 +172,115 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-zapier);
   }
+}
+
+/* Zapier Design System Utility Classes */
+@layer utilities {
+  /* Typography */
+  .zap-text-display-large {
+    font-size: var(--text-display-large);
+    line-height: var(--text-display-large);
+    font-weight: 600;
+  }
+  
+  .zap-text-display-medium {
+    font-size: var(--text-display-medium);
+    line-height: 40px;
+    font-weight: 600;
+  }
+  
+  .zap-text-heading-large {
+    font-size: var(--text-heading-large);
+    line-height: 32px;
+    font-weight: 600;
+  }
+  
+  .zap-text-heading-medium {
+    font-size: var(--text-heading-medium);
+    line-height: 28px;
+    font-weight: 600;
+  }
+  
+  .zap-text-heading-small {
+    font-size: var(--text-heading-small);
+    line-height: 24px;
+    font-weight: 600;
+  }
+  
+  .zap-text-body-large {
+    font-size: var(--text-body-large);
+    line-height: 28px;
+    font-weight: 400;
+  }
+  
+  .zap-text-body-medium {
+    font-size: var(--text-body-medium);
+    line-height: 24px;
+    font-weight: 400;
+  }
+  
+  .zap-text-body-small {
+    font-size: var(--text-body-small);
+    line-height: 20px;
+    font-weight: 400;
+  }
+  
+  .zap-text-caption {
+    font-size: var(--text-caption);
+    line-height: 16px;
+    font-weight: 400;
+  }
+  
+  /* Colors */
+  .zap-bg-orange { background-color: var(--color-zapier-orange); }
+  .zap-bg-orange-light { background-color: var(--color-zapier-orange-light); }
+  .zap-bg-orange-dark { background-color: var(--color-zapier-orange-dark); }
+  .zap-bg-blue { background-color: var(--color-zapier-blue); }
+  .zap-bg-warm-white { background-color: var(--color-warm-white); }
+  .zap-bg-light-gray { background-color: var(--color-light-gray); }
+  .zap-bg-charcoal { background-color: var(--color-charcoal); }
+  .zap-bg-deep-charcoal { background-color: var(--color-deep-charcoal); }
+  
+  .zap-text-orange { color: var(--color-zapier-orange); }
+  .zap-text-orange-light { color: var(--color-zapier-orange-light); }
+  .zap-text-blue { color: var(--color-zapier-blue); }
+  .zap-text-charcoal { color: var(--color-charcoal); }
+  .zap-text-deep-charcoal { color: var(--color-deep-charcoal); }
+  .zap-text-medium-gray { color: var(--color-medium-gray); }
+  .zap-text-dark-gray { color: var(--color-dark-gray); }
+  
+  /* Spacing */
+  .zap-p-xs { padding: var(--space-xs); }
+  .zap-p-sm { padding: var(--space-sm); }
+  .zap-p-md { padding: var(--space-md); }
+  .zap-p-lg { padding: var(--space-lg); }
+  .zap-p-xl { padding: var(--space-xl); }
+  .zap-p-2xl { padding: var(--space-2xl); }
+  .zap-p-3xl { padding: var(--space-3xl); }
+  
+  .zap-m-xs { margin: var(--space-xs); }
+  .zap-m-sm { margin: var(--space-sm); }
+  .zap-m-md { margin: var(--space-md); }
+  .zap-m-lg { margin: var(--space-lg); }
+  .zap-m-xl { margin: var(--space-xl); }
+  .zap-m-2xl { margin: var(--space-2xl); }
+  .zap-m-3xl { margin: var(--space-3xl); }
+  
+  /* Border Radius */
+  .zap-rounded-sm { border-radius: var(--radius-zap-sm); }
+  .zap-rounded-md { border-radius: var(--radius-zap-md); }
+  .zap-rounded-lg { border-radius: var(--radius-zap-lg); }
+  .zap-rounded-xl { border-radius: var(--radius-zap-xl); }
+  
+  /* Shadows */
+  .zap-shadow-subtle { box-shadow: var(--shadow-zap-subtle); }
+  .zap-shadow-medium { box-shadow: var(--shadow-zap-medium); }
+  .zap-shadow-large { box-shadow: var(--shadow-zap-large); }
+  
+  /* Transitions */
+  .zap-transition-fast { transition: all var(--transition-zap-fast); }
+  .zap-transition-normal { transition: all var(--transition-zap-normal); }
+  .zap-transition-slow { transition: all var(--transition-zap-slow); }
 }
