@@ -1,0 +1,98 @@
+# UI Components Consistency Rule
+
+## Core Principle
+
+When building or modifying user interfaces in this project, you must maintain consistency with the established UI component patterns demonstrated in [src/app/ui-components/page.tsx](mdc:src/app/ui-components/page.tsx).
+
+## Integration with ShadCN UI MCP
+
+This rule works in conjunction with [shadcn-ui-mcp.mdc](mdc:.cursor/rules/shadcn-ui-mcp.mdc). Always follow the shadcn-ui-mcp rule first, then apply the consistency requirements from this rule.
+
+## Required Actions for New Components
+
+### 1. UI Components Page Update
+When creating new UI components:
+- **MANDATORY**: Update [src/app/ui-components/page.tsx](mdc:src/app/ui-components/page.tsx) to include the new component
+- Add the component to the appropriate section (Buttons, Cards, Form Elements, etc.)
+- Include all variants, sizes, and states of the component
+- Provide clear examples with proper props and styling
+- Add descriptive CardTitle and CardDescription for each component section
+
+### 2. Component Documentation Standards
+For each new component added to the UI components page:
+- Use consistent naming: `zap-text-*` classes for typography
+- Include interactive examples where applicable (useState for dynamic components)
+- Show all available variants and sizes
+- Demonstrate proper icon usage with Lucide React icons
+- Include accessibility considerations in examples
+
+### 3. Styling Consistency
+- Use the established color palette: Zapier Orange (#FF4F00), Zapier Blue (#6366F1), and neutral colors
+- Apply consistent spacing using the 4px increment system
+- Use proper border radius: `rounded-small` (4px), `rounded-medium` (8px), `rounded-large` (12px)
+- Apply shadows: `shadow-subtle`, `shadow-medium`, `shadow-large`
+- Use semantic color classes for alerts and status indicators
+
+## Required Actions for Style Updates
+
+### 1. Rule Review and Update
+When updating existing styles or design patterns:
+- **MANDATORY**: Review this rule file for necessary updates
+- Update component examples in [src/app/ui-components/page.tsx](mdc:src/app/ui-components/page.tsx) to reflect changes
+- Ensure all new patterns are documented and demonstrated
+- Maintain backward compatibility where possible
+
+### 2. Design System Integration
+- Update color palette documentation if new colors are added
+- Refresh typography examples if new text styles are introduced
+- Update spacing and shadow examples for new design tokens
+- Ensure all changes are reflected in the appropriate tabs (Components, Typography, Colors, Spacing)
+
+## Component Usage Guidelines
+
+### Typography Classes
+Always use the established typography scale:
+- `zap-text-display-large` (48px) - Hero headings
+- `zap-text-display-medium` (36px) - Section headings
+- `zap-text-heading-large` (24px) - Card titles
+- `zap-text-heading-medium` (20px) - Subsection headings
+- `zap-text-heading-small` (16px) - Small headings
+- `zap-text-body-large` (18px) - Large body text
+- `zap-text-body-medium` (16px) - Standard body text
+- `zap-text-body-small` (14px) - Small body text
+- `zap-text-caption` (12px) - Captions and labels
+
+### Icon Usage
+- Import icons from `lucide-react`
+- Use consistent icon sizes: `w-4 h-4` for small, `w-5 h-5` for medium, `w-6 h-6` for large
+- Position icons with proper spacing: `mr-2`, `ml-2`, `gap-2`
+- Use semantic icons for different contexts (CheckCircle, AlertTriangle, Info, XCircle)
+
+### Layout Patterns
+- Use `Card`, `CardHeader`, `CardContent` for content containers
+- Apply `space-y-*` for consistent vertical spacing
+- Use `grid` layouts for responsive component arrangements
+- Include `Separator` components between sections
+
+## Quality Assurance
+
+### Before Finalizing Any UI Work
+1. Verify the component is properly documented in the UI components page
+2. Ensure all variants and states are demonstrated
+3. Check that styling follows the established design system
+4. Confirm accessibility features are included
+5. Test responsive behavior across different screen sizes
+
+### Maintenance Checklist
+- [ ] UI components page is up to date
+- [ ] All new components are properly documented
+- [ ] Design system consistency is maintained
+- [ ] This rule file reflects current patterns
+- [ ] Integration with shadcn-ui-mcp rule is preserved
+
+## File References
+
+Key files to maintain consistency with:
+- [src/app/ui-components/page.tsx](mdc:src/app/ui-components/page.tsx) - Main UI components showcase
+- [src/components/ui/](mdc:src/components/ui/) - Individual UI component implementations
+- [.cursor/rules/shadcn-ui-mcp.mdc](mdc:.cursor/rules/shadcn-ui-mcp.mdc) - ShadCN UI MCP integration rule
