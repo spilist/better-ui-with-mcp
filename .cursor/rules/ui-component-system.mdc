@@ -1,0 +1,144 @@
+---
+alwaysApply: true
+description: UI Components System - ShadCN with Zapier Design System
+---
+
+# UI Components System - ShadCN with Zapier Design System
+
+## Overview
+This project uses a custom UI component system built on ShadCN with Zapier design system styling. All UI components should follow the established patterns and be documented in the UI components showcase page.
+
+## Core Design System
+
+### Color Palette
+- **Primary Orange**: `#FF4F00` (Zapier brand color)
+- **Primary Blue**: `#6366F1` (Secondary brand color)
+- **Charcoal**: `#2D2E2E` (Primary text)
+- **Warm White**: `#FBFBF8` (Background)
+- **Success**: `#10B981`
+- **Warning**: `#F59E0B`
+- **Error**: `#EF4444`
+
+### Typography Scale
+Use Zapier typography classes:
+- `.zap-text-display-large` (48px) - Hero headings
+- `.zap-text-display-medium` (36px) - Section headings
+- `.zap-text-heading-large` (24px) - Card titles
+- `.zap-text-heading-medium` (20px) - Subsection headings
+- `.zap-text-body-large` (18px) - Large body text
+- `.zap-text-body-medium` (16px) - Standard body text
+- `.zap-text-body-small` (14px) - Small text
+- `.zap-text-caption` (12px) - Captions
+
+### Component Structure
+All UI components are located in [src/components/ui/](mdc:src/components/ui/) and follow these patterns:
+
+1. **Use class-variance-authority (cva)** for variant management
+2. **Follow ShadCN patterns** with forwardRef and proper TypeScript interfaces
+3. **Use Zapier design tokens** from [globals.css](mdc:src/app/globals.css)
+4. **Include proper displayName** for debugging
+
+## Available Components
+
+### Button Component
+[src/components/ui/button.tsx](mdc:src/components/ui/button.tsx)
+- **Variants**: `primary`, `secondary`, `text`
+- **Sizes**: `default`, `sm`, `lg`, `icon`
+- **Usage**: Primary actions, secondary actions, text links
+
+### Card Component
+[src/components/ui/card.tsx](mdc:src/components/ui/card.tsx)
+- **Variants**: `default`, `interactive`, `hero`
+- **Subcomponents**: `CardHeader`, `CardTitle`, `CardDescription`, `CardContent`, `CardFooter`
+- **Usage**: Content containers, interactive elements, featured sections
+
+### Badge Component
+[src/components/ui/badge.tsx](mdc:src/components/ui/badge.tsx)
+- **Variants**: `default`, `success`, `warning`, `error`
+- **Usage**: Status indicators, labels, tags
+
+### Input Component
+[src/components/ui/input.tsx](mdc:src/components/ui/input.tsx)
+- **Usage**: Text inputs, form fields
+- **Styling**: Zapier border and focus states
+
+### Select Component
+[src/components/ui/select.tsx](mdc:src/components/ui/select.tsx)
+- **Usage**: Dropdown selections
+- **Styling**: Consistent with input styling
+
+### Icon Component
+[src/components/ui/icon.tsx](mdc:src/components/ui/icon.tsx)
+- **Sizes**: `small`, `medium`, `large`, `extra-large`
+- **Usage**: Decorative and functional icons
+
+### Navigation Component
+[src/components/ui/navigation.tsx](mdc:src/components/ui/navigation.tsx)
+- **Subcomponents**: `NavigationLogo`, `NavigationPrimary`, `NavigationSecondary`, `NavigationItem`
+- **Usage**: Main navigation, header navigation
+
+## UI Components Showcase
+[src/app/ui-components/page.tsx](mdc:src/app/ui-components/page.tsx) serves as the living documentation for all UI components.
+
+## Mandatory Rules
+
+### 1. Component Creation
+When creating new UI components:
+- **ALWAYS** add them to [src/components/ui/](mdc:src/components/ui/)
+- **ALWAYS** update [src/app/ui-components/page.tsx](mdc:src/app/ui-components/page.tsx) to showcase the new component
+- **ALWAYS** follow the established patterns from existing components
+- **ALWAYS** use Zapier design tokens and typography classes
+- **ALWAYS** include proper TypeScript interfaces and forwardRef
+
+### 2. Component Updates
+When updating existing components:
+- **ALWAYS** update the showcase in [src/app/ui-components/page.tsx](mdc:src/app/ui-components/page.tsx)
+- **ALWAYS** maintain backward compatibility unless breaking changes are necessary
+- **ALWAYS** update this rule file if design system changes are made
+
+### 3. Design System Consistency
+- **NEVER** use hardcoded colors - always use design tokens
+- **NEVER** use arbitrary Tailwind classes for typography - use Zapier typography classes
+- **ALWAYS** use the established shadow utilities: `.zap-shadow-subtle`, `.zap-shadow-medium`, `.zap-shadow-large`
+- **ALWAYS** use transition utilities: `.zap-transition`, `.zap-transition-hover`, `.zap-transition-focus`
+
+### 4. Component Documentation
+Each component in the showcase page should include:
+- All available variants with examples
+- All available sizes with examples
+- Usage guidelines and best practices
+- Interactive examples where applicable
+
+## File Structure
+```
+src/
+├── components/ui/          # All UI components
+│   ├── button.tsx
+│   ├── card.tsx
+│   ├── badge.tsx
+│   ├── input.tsx
+│   ├── select.tsx
+│   ├── icon.tsx
+│   └── navigation.tsx
+├── app/
+│   ├── ui-components/      # Component showcase
+│   │   └── page.tsx
+│   └── globals.css         # Design system tokens
+```
+
+## Best Practices
+1. **Component Composition**: Use compound components (like Card with CardHeader, CardContent)
+2. **Variant System**: Use cva for managing component variants
+3. **Accessibility**: Include proper ARIA attributes and keyboard navigation
+4. **Responsive Design**: Use Tailwind responsive utilities
+5. **Performance**: Use React.memo for expensive components when needed
+6. **Testing**: Include proper displayName for debugging
+
+## Maintenance Checklist
+- [ ] New components added to showcase page
+- [ ] All variants documented with examples
+- [ ] Design tokens used consistently
+- [ ] Typography classes applied correctly
+- [ ] Component follows established patterns
+- [ ] TypeScript interfaces are complete
+- [ ] Accessibility considerations included
